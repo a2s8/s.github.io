@@ -22,6 +22,8 @@
         .note { border-left: 4px solid var(--accent); background: var(--accent-soft); padding: 16px 20px; border-radius: 12px; }
         .price { font-size: 2.6rem; font-weight: 700; color: var(--accent); margin: 4px 0; }
         .video-placeholder { aspect-ratio: 16 / 9; display: grid; place-items: center; border-radius: 24px; background: var(--accent-soft); color: var(--accent); font-weight: 600; text-align: center; padding: 24px; }
+        .video-embed { aspect-ratio: 16 / 9; border-radius: 24px; overflow: hidden; background: #000; }
+        .video-embed iframe { width: 100%; height: 100%; border: 0; display: block; }
         .sources li { margin-bottom: 6px; }
         @media (max-width: 720px) { .step { grid-template-columns: 1fr; } .step img { max-width: 260px; } }
     </style>
@@ -35,8 +37,7 @@
 
         <section class="content-section">
             <div class="product-layout">
-                <!-- Replace with the YouTube embed (youtube-nocookie.com/embed/VIDEO_ID) after the video is published. -->
-                <div class="video-placeholder">Video coming soon on YouTube</div>
+                <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/YUb_N6xS6Gs" title="Galaxy Watch LTE Without Your Carrier: Hidden eSIM Menu" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
                 <div class="product-copy">
                     <p class="eyebrow">Avik's experiments · for parents</p>
                     <h1>My own number. On my wrist.</h1>
