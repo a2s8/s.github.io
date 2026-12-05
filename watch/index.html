@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#eef4f8">
+    <meta name="description" content="How we gave a kid's Galaxy Watch its own LTE number with a low-cost eSIM plan, and locked it down with Galaxy Watch for Kids, Google Family Link and School time.">
+    <title>A Kid's Galaxy Watch With Its Own Number | Avik's Experiments</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/family.css">
+    <style>
+        :root { --accent: #1f5f8b; --accent-soft: #dceaf3; --page: #eef4f8; }
+        .steps { counter-reset: step; display: grid; gap: 28px; }
+        .step { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 24px; align-items: start; }
+        .step h3::before { counter-increment: step; content: counter(step) ". "; color: var(--accent); }
+        .step img, .shot-row img { width: 100%; border-radius: 22px; border: 1px solid rgba(0,0,0,.12); box-shadow: 0 18px 40px -24px rgba(0,0,0,.45); background: #111; }
+        .shot-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; margin-top: 8px; }
+        .shot-row figure { margin: 0; }
+        .shot-row figcaption { font-size: .9rem; margin-top: 8px; opacity: .8; }
+        .note { border-left: 4px solid var(--accent); background: var(--accent-soft); padding: 16px 20px; border-radius: 12px; }
+        .price { font-size: 2.6rem; font-weight: 700; color: var(--accent); margin: 4px 0; }
+        .video-placeholder { aspect-ratio: 16 / 9; display: grid; place-items: center; border-radius: 24px; background: var(--accent-soft); color: var(--accent); font-weight: 600; text-align: center; padding: 24px; }
+        .sources li { margin-bottom: 6px; }
+        @media (max-width: 720px) { .step { grid-template-columns: 1fr; } .step img { max-width: 260px; } }
+    </style>
+</head>
+<body>
+    <main class="site-shell">
+        <header class="family-nav">
+            <a class="family-brand" href="/" aria-label="sripathi.one family home"><span class="family-brand-mark" aria-hidden="true">S1</span><span>sripathi.one</span></a>
+            <nav class="nav-links" aria-label="Page navigation"><a class="nav-link nav-link-extra" href="/a/">Avik's studio</a><a class="nav-link" href="/">Family home</a></nav>
+        </header>
+
+        <section class="content-section">
+            <div class="product-layout">
+                <!-- Replace with the YouTube embed (youtube-nocookie.com/embed/VIDEO_ID) after the video is published. -->
+                <div class="video-placeholder">Video coming soon on YouTube</div>
+                <div class="product-copy">
+                    <p class="eyebrow">Avik's experiments · for parents</p>
+                    <h1>My own number. On my wrist.</h1>
+                    <p class="lede">How we gave a kid's Galaxy Watch its own LTE phone number, without a phone and without our phone carrier's add-on, and how the parents still hold the off switch.</p>
+                    <div class="hero-actions">
+                        <a class="button" href="#steps">Jump to the steps</a>
+                        <a class="button button-secondary" href="/a/">More from Avik</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section" aria-labelledby="why-title">
+            <div class="section-heading"><h2 id="why-title">Why not just an Apple Watch?</h2><p>The short version of the problem.</p></div>
+            <div class="tile-grid">
+                <article class="info-tile"><h3>Apple Watch</h3><p>In the US it is the easy LTE choice, with wide carrier support. But you need an iPhone to set it up, and we are an Android family.</p></article>
+                <article class="info-tile"><h3>Galaxy Watch LTE</h3><p>Galaxy Watches have LTE too. The Galaxy Wearable app normally expects the watch plan to come from the same carrier as the parent's phone.</p></article>
+                <article class="info-tile"><h3>What we wanted</h3><p>A separate, low-cost number for the watch, so a kid can call home without carrying a phone.</p></article>
+            </div>
+        </section>
+
+        <section class="content-section" id="steps" aria-labelledby="steps-title">
+            <div class="section-heading"><h2 id="steps-title">The hidden menu, step by step</h2><p>What we did on our Galaxy Watch7 LTE, paired with a Samsung phone. Screenshots are from our own phone.</p></div>
+            <div class="steps">
+                <div class="step">
+                    <div><h3>Open the About screen</h3><p>On the parent's phone, open the <strong>Galaxy Wearable</strong> app, then <strong>Settings &rarr; About Galaxy Wearable</strong>.</p><p>Tap the large <strong>Galaxy Wearable</strong> title <strong>five times</strong>, quickly. Not four. Five.</p></div>
+                    <img src="img/1-about.jpg" alt="About Galaxy Wearable screen with the large Galaxy Wearable title" loading="lazy" width="420" height="862">
+                </div>
+                <div class="step">
+                    <div><h3>Find the hidden menu</h3><p>A <strong>Wearable Hidden Menu</strong> opens. Tap <strong>Module Test</strong>.</p></div>
+                    <img src="img/2-hidden-menu.jpg" alt="Wearable Hidden Menu with Module Test" loading="lazy" width="420" height="866">
+                </div>
+                <div class="step">
+                    <div><h3>Open the eSIM test</h3><p>Tap <strong>Esim Test</strong> to open the <strong>ESim Test Interface</strong>.</p></div>
+                    <img src="img/3-esim-test.jpg" alt="Galaxy Wearable test list with Esim Test" loading="lazy" width="420" height="866">
+                </div>
+                <div class="step">
+                    <div><h3>Turn on QR test mode</h3><p>Set <strong>QR TestMode</strong> to <strong>on</strong>. This lets the watch accept an eSIM QR code from another carrier.</p></div>
+                    <img src="img/4-qr-testmode.jpg" alt="ESim Test Interface showing QR TestMode on" loading="lazy" width="420" height="866">
+                </div>
+                <div class="step">
+                    <div><h3>Add the plan on the watch</h3><p>Buy a watch-friendly prepaid plan and get its eSIM QR code. Then, on the watch, open the mobile network settings, choose to add a plan, and scan the QR code.</p></div>
+                    <div class="note"><p><strong>Our plan:</strong> Tello.</p><p class="price">$6 + taxes</p><p>About $7.66 a month in our state, per watch. 1 GB, 100 minutes, unlimited text. We pay for it ourselves; this is not sponsored.</p></div>
+                </div>
+            </div>
+            <p class="note" style="margin-top:28px"><strong>Please note:</strong> this is an unofficial test menu. It worked on our watch. It may change with app updates, and your carrier must offer an eSIM plan that works on a watch.</p>
+        </section>
+
+        <section class="content-section" aria-labelledby="kids-title">
+            <div class="section-heading"><h2 id="kids-title">Parents keep the remote</h2><p>Galaxy Watch for Kids links the watch to Google Family Link.</p></div>
+            <div class="tile-grid">
+                <article class="info-tile"><h3>Kids mode</h3><p>Samsung's Galaxy Watch for Kids (US, LTE models) is managed from the Google Family Link app on the parent's phone.</p></article>
+                <article class="info-tile"><h3>Who can call</h3><p>Parents choose who the watch can call and text, and can lock the watch at any time.</p></article>
+                <article class="info-tile"><h3>School time</h3><p>On school days the watch becomes just a watch. Access to apps is limited, and calls stay available.</p></article>
+                <article class="info-tile"><h3>Chrome too</h3><p>In Family Link, Chrome on a kid's Chromebook can be set to open only sites the parents approved.</p></article>
+            </div>
+            <div class="shot-row">
+                <figure><img src="img/5-family-link-devices.jpg" alt="Family Link device list with Lock buttons" loading="lazy" width="420" height="866"><figcaption>Lock the watch from Family Link.</figcaption></figure>
+                <figure><img src="img/6-school-time.jpg" alt="Family Link Schedules with School time turned on" loading="lazy" width="420" height="866"><figcaption>School time schedule.</figcaption></figure>
+                <figure><img src="img/7-chrome-approved-sites.jpg" alt="Family Link Google Chrome and Web set to only allow approved sites" loading="lazy" width="420" height="866"><figcaption>Only approved sites in Chrome.</figcaption></figure>
+            </div>
+        </section>
+
+        <section class="content-section" aria-labelledby="sources-title">
+            <div class="section-heading"><h2 id="sources-title">Sources</h2><p>Checked December 2026.</p></div>
+            <ul class="sources">
+                <li><a href="https://www.samsung.com/us/watches/galaxy-watch-for-kids/" rel="noreferrer" target="_blank">Samsung: Galaxy Watch for Kids</a></li>
+                <li><a href="https://blog.google/products/wear-os/galaxy-watch7-kids-family-link/" rel="noreferrer" target="_blank">Google: Samsung's kid-friendly smartwatch experience with Family Link</a></li>
+                <li>Hidden menu steps: our own screen recording, December 2026.</li>
+            </ul>
+        </section>
+
+        <footer class="site-footer"><span>&copy; 2026 Sripathi Family</span><a href="/a/">Back to Avik's studio</a></footer>
+    </main>
+</body>
+</html>
