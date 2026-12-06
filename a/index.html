@@ -23,8 +23,9 @@
         .latest-feature { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 28px; align-items: center; }
         .latest-copy h3 { font-size: 1.9rem; margin: 0 0 10px; }
         .latest-copy p { color: var(--muted); line-height: 1.65; }
-        .shorts-grid, #projects .tile-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-        @media (max-width: 800px) { .latest-feature { grid-template-columns: 1fr; } .shorts-grid, #projects .tile-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+        .shorts-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        #projects .tile-grid { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+        @media (max-width: 800px) { .latest-feature { grid-template-columns: 1fr; } .shorts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     </style>
 </head>
 <body>
@@ -141,6 +142,11 @@
                 <a class="project-tile" href="/watch/">
                     <h3>My Own Number</h3>
                     <p>A Galaxy Watch with its own number on a $6 eSIM plan. The full parent's guide.</p>
+                    <span class="tile-link">Open guide &rarr;</span>
+                </a>
+                <a class="project-tile" href="/kindle/">
+                    <h3>Free Kindle Books</h3>
+                    <p>Three legal ways to fill a Kindle for $0: Libby, Send to Kindle and email.</p>
                     <span class="tile-link">Open guide &rarr;</span>
                 </a>
                 <a class="project-tile" href="/toy1/">

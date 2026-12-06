@@ -5,6 +5,7 @@
 ## Guides
 
 - [Kid's Galaxy Watch with its own number ($6 eSIM)](https://sripathi.one/watch/): give a Galaxy Watch LTE its own phone number on a prepaid eSIM without the parent's carrier, using a hidden Galaxy Wearable test menu; then set up Galaxy Watch for Kids and Google Family Link controls (approved contacts, School time, location, app approvals). Includes an Apple Watch comparison and FAQ.
+- [Free Kindle books for $0](https://sripathi.one/kindle/): three legal ways to get free books on a Kindle: borrow US library ebooks with Libby (Read With Kindle, Get Library Book), send DRM-free EPUBs with Amazon Send to Kindle, or email a PDF to the Kindle's address after approving the sender. Includes a comparison table, tips and FAQ.
 
 ## Projects
 
