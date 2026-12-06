@@ -20,6 +20,11 @@ Use for every informative guide (`/watch/`, `/kindle/`, ...). Copy `watch/index.
 - Only verified claims. Say what is official and what is our own test.
 - Images: `alt`, `width`, `height`, `loading="lazy"`.
 
+## Affiliate links (Amazon Associates tag `sripathi-20`)
+- Every product we show gets an Amazon link with `?tag=sripathi-20` (or a SiteStripe amzn.to link), `rel="noreferrer sponsored"`.
+- Use an exact `/dp/ASIN` link when the exact model is known; otherwise a search link (`/s?k=...&tag=sripathi-20`).
+- Add the `.affiliate-note` disclosure above the footer. Put the same disclosure in the YouTube description.
+
 ## Site files
 - Add the URL to `sitemap.xml` (with `lastmod`) and a one-line summary to `llms.txt`.
 - Private pages: `noindex` meta; never list them in `sitemap.xml`, `llms.txt` or `robots.txt`.
