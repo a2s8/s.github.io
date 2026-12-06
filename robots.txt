@@ -1,0 +1,6 @@
+# sripathi.one — public guides welcome search and AI crawlers.
+# Private pages carry a noindex meta tag instead of being listed here.
+User-agent: *
+Allow: /
+
+Sitemap: https://sripathi.one/sitemap.xml

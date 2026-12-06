@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Public, indexable pages only. Add each new guide (for example /kindle/) here. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://sripathi.one/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://sripathi.one/a/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://sripathi.one/watch/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://sripathi.one/glow/</loc></url>
+  <url><loc>https://sripathi.one/toy1/</loc></url>
+  <url><loc>https://sripathi.one/legof1/</loc></url>
+</urlset>

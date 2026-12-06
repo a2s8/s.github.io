@@ -1,0 +1,14 @@
+# sripathi.one
+
+> A family site. Avik's experiments: a kid tests gadgets and explains tech hacks that are useful to parents. Each guide pairs a YouTube video with written steps, costs, sources and limits. Not sponsored.
+
+## Guides
+
+- [Kid's Galaxy Watch with its own number ($6 eSIM)](https://sripathi.one/watch/): give a Galaxy Watch LTE its own phone number on a prepaid eSIM without the parent's carrier, using a hidden Galaxy Wearable test menu; then set up Galaxy Watch for Kids and Google Family Link controls (approved contacts, School time, location, app approvals). Includes an Apple Watch comparison and FAQ.
+
+## Projects
+
+- [Avik's studio](https://sripathi.one/a/): videos and builds.
+- [LED glow tubes](https://sripathi.one/glow/)
+- [Magic chameleon toy](https://sripathi.one/toy1/)
+- [LEGO Audi F1](https://sripathi.one/legof1/)

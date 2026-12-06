@@ -14,3 +14,4 @@ Static site for `sripathi.one`.
 
 - `/` - neutral portal
 - `/trip/` - share-safe mobile trip plan
+- `/watch/` - public guide; new guides follow `docs/guide-page-checklist.md`
