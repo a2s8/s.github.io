@@ -4,27 +4,55 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#eef4f8">
-    <meta name="description" content="How we gave a kid's Galaxy Watch its own LTE number with a low-cost eSIM plan, and locked it down with Galaxy Watch for Kids, Google Family Link and School time.">
-    <title>A Kid's Galaxy Watch With Its Own Number | Avik's Experiments</title>
+    <meta name="description" content="A full parent's guide: give a kid's Galaxy Watch LTE its own phone number on a $6 prepaid eSIM plan, without the big-carrier add-on, then lock it down with Galaxy Watch for Kids and Google Family Link.">
+    <title>Kid's Galaxy Watch With Its Own Number: Full Guide | Avik's Experiments</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/assets/family.css">
     <style>
         :root { --accent: #1f5f8b; --accent-soft: #dceaf3; --page: #eef4f8; }
-        .steps { counter-reset: step; display: grid; gap: 28px; }
+        .hero-copy { max-width: 820px; margin-bottom: 28px; }
+        .hero-copy h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); }
+        .hero-copy .lede { color: var(--muted); line-height: 1.68; font-size: 1.08rem; }
+        .video-embed { aspect-ratio: 16 / 9; border-radius: 24px; overflow: hidden; background: #000; }
+        .video-embed iframe { width: 100%; height: 100%; border: 0; display: block; }
+        .glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-top: 24px; }
+        .glance div { background: var(--accent-soft); border-radius: 16px; padding: 16px 18px; }
+        .glance b { display: block; font-size: 1.5rem; color: var(--accent); }
+        .glance span { font-size: .88rem; color: var(--muted); }
+        .toc { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; padding: 0; list-style: none; }
+        .toc a { display: inline-block; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); text-decoration: none; font-size: .86rem; font-weight: 600; color: var(--accent); background: #fff; }
+        .toc a:hover { background: var(--accent-soft); }
+        .checklist { list-style: none; padding: 0; display: grid; gap: 12px; }
+        .checklist li { padding: 14px 18px 14px 50px; border: 1px solid var(--line); border-radius: 14px; position: relative; line-height: 1.55; }
+        .checklist li::before { content: "\2713"; position: absolute; left: 18px; top: 13px; width: 22px; height: 22px; border-radius: 50%; background: var(--accent); color: #fff; font-size: .8rem; display: grid; place-items: center; }
+        .compare-wrap { overflow-x: auto; }
+        table.compare { width: 100%; border-collapse: collapse; min-width: 640px; font-size: .94rem; }
+        .compare th, .compare td { text-align: left; padding: 14px 16px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.5; }
+        .compare thead th { font-family: "DM Serif Display", serif; font-weight: 400; font-size: 1.1rem; }
+        .compare th[scope=row] { color: var(--muted); font-weight: 600; width: 22%; }
+        .compare .ours { background: var(--accent-soft); }
+        .part { margin-top: 36px; }
+        .part-label { display: inline-block; font-size: .74rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #fff; background: var(--accent); padding: 5px 12px; border-radius: 999px; }
+        .steps { counter-reset: step; display: grid; gap: 28px; margin-top: 18px; }
         .step { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 24px; align-items: start; }
         .step h3::before { counter-increment: step; content: counter(step) ". "; color: var(--accent); }
         .step img, .shot-row img { width: 100%; height: auto; border-radius: 22px; border: 1px solid rgba(0,0,0,.12); box-shadow: 0 18px 40px -24px rgba(0,0,0,.45); background: #111; }
-        .shot-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; margin-top: 8px; }
+        .shot-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; margin-top: 18px; }
         .shot-row figure { margin: 0; }
         .shot-row figcaption { font-size: .9rem; margin-top: 8px; opacity: .8; }
         .note { border-left: 4px solid var(--accent); background: var(--accent-soft); padding: 16px 20px; border-radius: 12px; }
+        .note.warn { border-left-color: #b4690e; background: #fbefdc; }
         .price { font-size: 2.6rem; font-weight: 700; color: var(--accent); margin: 4px 0; }
-        .video-placeholder { aspect-ratio: 16 / 9; display: grid; place-items: center; border-radius: 24px; background: var(--accent-soft); color: var(--accent); font-weight: 600; text-align: center; padding: 24px; }
-        .video-embed { aspect-ratio: 16 / 9; border-radius: 24px; overflow: hidden; background: #000; }
-        .video-embed iframe { width: 100%; height: 100%; border: 0; display: block; }
+        details.faq { border-bottom: 1px solid var(--line); padding: 18px 0; }
+        details.faq summary { cursor: pointer; font-family: "DM Serif Display", serif; font-size: 1.15rem; color: var(--accent); list-style: none; }
+        details.faq summary::-webkit-details-marker { display: none; }
+        details.faq summary::before { content: "+ "; }
+        details.faq[open] summary::before { content: "\2212  "; }
+        details.faq p { color: var(--muted); line-height: 1.65; margin: 10px 0 0; }
         .sources li { margin-bottom: 6px; }
+        .updated { font-size: .85rem; color: var(--muted); }
         @media (max-width: 720px) { .step { grid-template-columns: 1fr; } .step img { max-width: 260px; } }
     </style>
 </head>
@@ -36,77 +64,159 @@
         </header>
 
         <section class="content-section">
-            <div class="product-layout">
-                <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/YUb_N6xS6Gs" title="Galaxy Watch LTE Without Your Carrier: Hidden eSIM Menu" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-                <div class="product-copy">
-                    <p class="eyebrow">Avik's experiments · for parents</p>
-                    <h1>My own number. On my wrist.</h1>
-                    <p class="lede">How we gave a kid's Galaxy Watch its own LTE phone number, without a phone and without our phone carrier's add-on, and how the parents still hold the off switch.</p>
-                    <div class="hero-actions">
-                        <a class="button" href="#steps">Jump to the steps</a>
-                        <a class="button button-secondary" href="/a/">More from Avik</a>
-                    </div>
-                </div>
+            <div class="hero-copy">
+                <p class="eyebrow">Avik's experiments · a parent's guide</p>
+                <h1>My own number. On my wrist.</h1>
+                <p class="lede">How we gave a kid's Galaxy Watch its own LTE phone number on a $6 prepaid plan, with no phone in the kid's pocket and no big-carrier family plan. Then how the parents keep the off switch.</p>
+            </div>
+            <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/YUb_N6xS6Gs" title="Galaxy Watch LTE Without Your Carrier: Hidden eSIM Menu" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+            <div class="glance" aria-label="At a glance">
+                <div><b>$6 + tax</b><span>our watch plan per month (about $7.66 in our state)</span></div>
+                <div><b>Own number</b><span>the watch calls and texts without a phone nearby</span></div>
+                <div><b>Any carrier</b><span>for the parents' phones; no add-on line needed</span></div>
+                <div><b>Parent control</b><span>contacts, School time, location, lock</span></div>
+            </div>
+            <ul class="toc" aria-label="On this page">
+                <li><a href="#why">Why this way</a></li>
+                <li><a href="#compare">Cost compared</a></li>
+                <li><a href="#need">What you need</a></li>
+                <li><a href="#esim">Part 1: eSIM</a></li>
+                <li><a href="#kids">Part 2: Kids mode</a></li>
+                <li><a href="#controls">Part 3: Parent controls</a></li>
+                <li><a href="#tips">Tips and warnings</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+        </section>
+
+        <section class="content-section" id="why" aria-labelledby="why-title">
+            <div class="section-heading"><h2 id="why-title">Why do it this way?</h2><p>The goal: a separate number for the kid, at the lowest monthly cost.</p></div>
+            <div class="tile-grid">
+                <article class="info-tile"><h3>Apple Watch</h3><p>An Apple Watch can have its own number through Apple's family setup. But a parent needs an iPhone, and the watch line must come from a carrier that supports it. We are an Android family.</p></article>
+                <article class="info-tile"><h3>Galaxy Watch, the normal way</h3><p>The Galaxy Wearable app normally expects the watch plan to come from the same carrier as the parent's phone, as a paid add-on line.</p></article>
+                <article class="info-tile"><h3>Galaxy Watch, our way</h3><p>A hidden test menu lets the watch accept an eSIM QR code from another carrier. We used a $6 prepaid plan. The parents keep their own carrier.</p></article>
             </div>
         </section>
 
-        <section class="content-section" aria-labelledby="why-title">
-            <div class="section-heading"><h2 id="why-title">Why not just an Apple Watch?</h2><p>The short version of the problem.</p></div>
-            <div class="tile-grid">
-                <article class="info-tile"><h3>Apple Watch</h3><p>In the US it is the easy LTE choice, with wide carrier support. But you need an iPhone to set it up, and we are an Android family.</p></article>
-                <article class="info-tile"><h3>Galaxy Watch LTE</h3><p>Galaxy Watches have LTE too. The Galaxy Wearable app normally expects the watch plan to come from the same carrier as the parent's phone.</p></article>
-                <article class="info-tile"><h3>What we wanted</h3><p>A separate, low-cost number for the watch, so a kid can call home without carrying a phone.</p></article>
+        <section class="content-section" id="compare" aria-labelledby="compare-title">
+            <div class="section-heading"><h2 id="compare-title">The three options, side by side</h2><p>Check current prices with each carrier; they change.</p></div>
+            <div class="compare-wrap">
+                <table class="compare">
+                    <thead><tr><th></th><th>Apple Watch (family setup)</th><th>Galaxy Watch, carrier add-on</th><th class="ours">Galaxy Watch + prepaid eSIM (ours)</th></tr></thead>
+                    <tbody>
+                        <tr><th scope="row">Parent's phone</th><td>iPhone</td><td>Samsung Galaxy phone</td><td class="ours">Samsung Galaxy phone</td></tr>
+                        <tr><th scope="row">Watch plan from</th><td>A carrier on Apple's supported list</td><td>Usually the parent's carrier</td><td class="ours">A prepaid eSIM carrier you choose</td></tr>
+                        <tr><th scope="row">Monthly cost</th><td>Carrier's watch-line price</td><td>Carrier's watch-line price</td><td class="ours">$6 + taxes (our Tello plan)</td></tr>
+                        <tr><th scope="row">Kid controls</th><td>Apple's family controls</td><td>Galaxy Watch for Kids + Family Link</td><td class="ours">Galaxy Watch for Kids + Family Link (works on ours)</td></tr>
+                        <tr><th scope="row">Official?</th><td>Yes</td><td>Yes</td><td class="ours">No: uses an unofficial test menu</td></tr>
+                    </tbody>
+                </table>
             </div>
+        </section>
+
+        <section class="content-section" id="need" aria-labelledby="need-title">
+            <div class="section-heading"><h2 id="need-title">What you need before you start</h2><p>Get these ready first. It saves a second trip through setup.</p></div>
+            <ul class="checklist">
+                <li><strong>A Galaxy Watch with LTE.</strong> Samsung lists Galaxy Watch for Kids on the Galaxy Watch8 LTE, Watch7 LTE and Watch6 LTE. A Bluetooth-only watch has no cellular radio and cannot take a number. Ours is a Galaxy Watch7 LTE.</li>
+                <li><strong>A Samsung Galaxy phone</strong> for the parent, with the Galaxy Wearable app. Samsung requires first pairing with a compatible Samsung phone.</li>
+                <li><strong>Accounts:</strong> a Samsung account and a Google account for the parent, and the same two for the child. Family Link supervises the child's Google account. You can create the child's account during setup.</li>
+                <li><strong>A prepaid plan that supports eSIM</strong> and gives you an eSIM QR code. Ours is Tello at $6 a month: 1 GB data, 100 minutes, unlimited texts.</li>
+                <li><strong>The latest software</strong> on the watch and the Galaxy Wearable app. Google's help page asks for the latest watch software.</li>
+                <li><strong>Wi-Fi and a charged watch.</strong> Setup and updates take a while.</li>
+            </ul>
         </section>
 
         <section class="content-section" id="steps" aria-labelledby="steps-title">
-            <div class="section-heading"><h2 id="steps-title">The hidden menu, step by step</h2><p>What we did on our Galaxy Watch7 LTE, paired with a Samsung phone. Screenshots are from our own phone.</p></div>
-            <div class="steps">
-                <div class="step">
-                    <div><h3>Open the About screen</h3><p>On the parent's phone, open the <strong>Galaxy Wearable</strong> app, then <strong>Settings &rarr; About Galaxy Wearable</strong>.</p><p>Tap the large <strong>Galaxy Wearable</strong> title <strong>five times</strong>, quickly. Not four. Five.</p></div>
-                    <img src="img/1-about.jpg" alt="About Galaxy Wearable screen with the large Galaxy Wearable title" loading="lazy" width="420" height="862">
-                </div>
-                <div class="step">
-                    <div><h3>Find the hidden menu</h3><p>A <strong>Wearable Hidden Menu</strong> opens. Tap <strong>Module Test</strong>.</p></div>
-                    <img src="img/2-hidden-menu.jpg" alt="Wearable Hidden Menu with Module Test" loading="lazy" width="420" height="866">
-                </div>
-                <div class="step">
-                    <div><h3>Open the eSIM test</h3><p>Tap <strong>Esim Test</strong> to open the <strong>ESim Test Interface</strong>.</p></div>
-                    <img src="img/3-esim-test.jpg" alt="Galaxy Wearable test list with Esim Test" loading="lazy" width="420" height="866">
-                </div>
-                <div class="step">
-                    <div><h3>Turn on QR test mode</h3><p>Set <strong>QR TestMode</strong> to <strong>on</strong>. This lets the watch accept an eSIM QR code from another carrier.</p></div>
-                    <img src="img/4-qr-testmode.jpg" alt="ESim Test Interface showing QR TestMode on" loading="lazy" width="420" height="866">
-                </div>
-                <div class="step">
-                    <div><h3>Add the plan on the watch</h3><p>Buy a watch-friendly prepaid plan and get its eSIM QR code. Then, on the watch, open the mobile network settings, choose to add a plan, and scan the QR code.</p></div>
-                    <div class="note"><p><strong>Our plan:</strong> Tello.</p><p class="price">$6 + taxes</p><p>About $7.66 a month in our state, per watch. 1 GB, 100 minutes, unlimited text. We pay for it ourselves; this is not sponsored.</p></div>
+            <div class="section-heading"><h2 id="steps-title">Step by step</h2><p>What we did on our Galaxy Watch7 LTE, paired with a Samsung phone. Screenshots are from our own phone.</p></div>
+
+            <div class="part" id="esim">
+                <span class="part-label">Part 1</span>
+                <h3>Let the watch accept another carrier's eSIM</h3>
+                <div class="steps">
+                    <div class="step">
+                        <div><h3>Open the About screen</h3><p>On the parent's phone, open the <strong>Galaxy Wearable</strong> app, then <strong>Settings &rarr; About Galaxy Wearable</strong>.</p><p>Tap the large <strong>Galaxy Wearable</strong> title <strong>five times</strong>, quickly. Not four. Five.</p></div>
+                        <img src="img/1-about.jpg" alt="About Galaxy Wearable screen with the large Galaxy Wearable title" loading="lazy" width="420" height="862">
+                    </div>
+                    <div class="step">
+                        <div><h3>Find the hidden menu</h3><p>A <strong>Wearable Hidden Menu</strong> opens. Tap <strong>Module Test</strong>.</p></div>
+                        <img src="img/2-hidden-menu.jpg" alt="Wearable Hidden Menu with Module Test" loading="lazy" width="420" height="866">
+                    </div>
+                    <div class="step">
+                        <div><h3>Open the eSIM test</h3><p>Tap <strong>Esim Test</strong> to open the <strong>ESim Test Interface</strong>.</p></div>
+                        <img src="img/3-esim-test.jpg" alt="Galaxy Wearable test list with Esim Test" loading="lazy" width="420" height="866">
+                    </div>
+                    <div class="step">
+                        <div><h3>Turn on QR test mode</h3><p>Set <strong>QR TestMode</strong> to <strong>on</strong>. This lets the watch accept an eSIM QR code from another carrier.</p><p>Change nothing else in this menu.</p></div>
+                        <img src="img/4-qr-testmode.jpg" alt="ESim Test Interface showing QR TestMode on" loading="lazy" width="420" height="866">
+                    </div>
+                    <div class="step">
+                        <div><h3>Add the plan on the watch</h3><p>Buy the prepaid plan and get its eSIM QR code. Then, on the watch, open the mobile network settings, choose to add a plan, and scan the QR code.</p><p>When it is active, make a test call and send a test text from the watch before you go on.</p></div>
+                        <div class="note"><p><strong>Our plan:</strong> Tello.</p><p class="price">$6 + taxes</p><p>About $7.66 a month in our state, per watch. 1 GB, 100 minutes, unlimited text. We pay for it ourselves; this is not sponsored.</p></div>
+                    </div>
                 </div>
             </div>
-            <p class="note" style="margin-top:28px"><strong>Please note:</strong> this is an unofficial test menu. It worked on our watch. It may change with app updates, and your carrier must offer an eSIM plan that works on a watch.</p>
+
+            <div class="part" id="kids">
+                <span class="part-label">Part 2</span>
+                <h3>Turn it into a kid's watch</h3>
+                <p>Galaxy Watch for Kids is Samsung's kid mode, managed with Google Family Link. You start it from the Galaxy Wearable app on the parent's Samsung phone. It sets up the child's accounts, approved contacts, School time and apps.</p>
+                <ul class="checklist">
+                    <li>Follow Google's own walkthrough: <a href="https://support.google.com/families/answer/15843593" rel="noreferrer" target="_blank">Set up Galaxy Watch for Kids</a>. It lists what you need and each screen.</li>
+                    <li>Parental consent is required for a child under 13.</li>
+                    <li>Afterwards, manage the watch from the <strong>Family Link</strong> app on the parent's phone.</li>
+                </ul>
+                <p class="note" style="margin-top:18px">Samsung's fine print lists Verizon, AT&amp;T and T-Mobile at launch for Galaxy Watch for Kids. Our watch runs kid mode on a Tello eSIM, and it works for us. Your carrier may differ, so test before you rely on it.</p>
+            </div>
+
+            <div class="part" id="controls">
+                <span class="part-label">Part 3</span>
+                <h3>Set the parent controls</h3>
+                <div class="tile-grid" style="margin-top:18px">
+                    <article class="info-tile"><h3>Approved contacts</h3><p>Parents choose who the watch can call and text. Samsung says emergency services and emergency contacts stay reachable whatever you set.</p></article>
+                    <article class="info-tile"><h3>School time</h3><p>A schedule that silences the watch in class. Set it from your phone, or turn it on when needed.</p></article>
+                    <article class="info-tile"><h3>Location</h3><p>See the watch's last location, and get alerts when the kid leaves or arrives at a place like home or school.</p></article>
+                    <article class="info-tile"><h3>Apps</h3><p>The kid asks; the parent approves each app or watch face from Google Play.</p></article>
+                    <article class="info-tile"><h3>Lock</h3><p>Lock the watch from Family Link at any time.</p></article>
+                    <article class="info-tile"><h3>Bonus: Chrome</h3><p>In Family Link, Chrome on a kid's Chromebook can be set to open only sites the parents approved.</p></article>
+                </div>
+                <div class="shot-row">
+                    <figure><img src="img/5-family-link-devices.jpg" alt="Family Link device list with Lock buttons" loading="lazy" width="420" height="866"><figcaption>Lock the watch from Family Link.</figcaption></figure>
+                    <figure><img src="img/6-school-time.jpg" alt="Family Link Schedules with School time turned on" loading="lazy" width="420" height="866"><figcaption>School time schedule.</figcaption></figure>
+                    <figure><img src="img/7-chrome-approved-sites.jpg" alt="Family Link Google Chrome and Web set to only allow approved sites" loading="lazy" width="420" height="866"><figcaption>Only approved sites in Chrome.</figcaption></figure>
+                </div>
+            </div>
         </section>
 
-        <section class="content-section" aria-labelledby="kids-title">
-            <div class="section-heading"><h2 id="kids-title">Parents keep the remote</h2><p>Galaxy Watch for Kids links the watch to Google Family Link.</p></div>
+        <section class="content-section" id="tips" aria-labelledby="tips-title">
+            <div class="section-heading"><h2 id="tips-title">Tips and warnings</h2><p>What we wish we had known first.</p></div>
             <div class="tile-grid">
-                <article class="info-tile"><h3>Kids mode</h3><p>Samsung's Galaxy Watch for Kids (US, LTE models) is managed from the Google Family Link app on the parent's phone.</p></article>
-                <article class="info-tile"><h3>Who can call</h3><p>Parents choose who the watch can call and text, and can lock the watch at any time.</p></article>
-                <article class="info-tile"><h3>School time</h3><p>On school days the watch becomes just a watch. Access to apps is limited, and calls stay available.</p></article>
-                <article class="info-tile"><h3>Chrome too</h3><p>In Family Link, Chrome on a kid's Chromebook can be set to open only sites the parents approved.</p></article>
+                <article class="info-tile"><h3>It is a test menu</h3><p>The hidden menu is unofficial. It worked on our watch. An app update can change or remove it.</p></article>
+                <article class="info-tile"><h3>Not every plan works</h3><p>The plan must offer eSIM by QR code. Samsung also warns that a carrier may not support stand-alone voice calls in every area.</p></article>
+                <article class="info-tile"><h3>Location is not a guarantee</h3><p>Samsung says location sharing depends on network and power, and may not be reliable in an emergency. Airplane mode turns it off.</p></article>
+                <article class="info-tile"><h3>Watch the data</h3><p>Our plan has 1 GB. Calls, texts and location use little. Streaming apps would use much more, so we approve apps one by one.</p></article>
+                <article class="info-tile"><h3>Write down the number</h3><p>Save the watch's new number in the parents' phones and add it to the approved contacts, so calls go both ways.</p></article>
+                <article class="info-tile"><h3>Charge every night</h3><p>LTE uses more battery. Make charging part of the bedtime routine.</p></article>
             </div>
-            <div class="shot-row">
-                <figure><img src="img/5-family-link-devices.jpg" alt="Family Link device list with Lock buttons" loading="lazy" width="420" height="866"><figcaption>Lock the watch from Family Link.</figcaption></figure>
-                <figure><img src="img/6-school-time.jpg" alt="Family Link Schedules with School time turned on" loading="lazy" width="420" height="866"><figcaption>School time schedule.</figcaption></figure>
-                <figure><img src="img/7-chrome-approved-sites.jpg" alt="Family Link Google Chrome and Web set to only allow approved sites" loading="lazy" width="420" height="866"><figcaption>Only approved sites in Chrome.</figcaption></figure>
-            </div>
+        </section>
+
+        <section class="content-section" id="faq" aria-labelledby="faq-title">
+            <div class="section-heading"><h2 id="faq-title">Questions parents ask</h2><p>Short answers.</p></div>
+            <details class="faq"><summary>Does my kid need a phone?</summary><p>No. The watch has its own number. The parent's Samsung phone is needed only to set it up and manage it.</p></details>
+            <details class="faq"><summary>Can I set this up from an iPhone?</summary><p>No. Samsung requires first pairing with a compatible Samsung phone, and the hidden menu is in the Galaxy Wearable app.</p></details>
+            <details class="faq"><summary>Can an Apple Watch do the same thing?</summary><p>An Apple Watch can have its own number with Apple's family setup. It needs a parent iPhone and a watch line from a carrier Apple supports. Cheap prepaid eSIM plans are generally not an option there.</p></details>
+            <details class="faq"><summary>The hidden menu does not open.</summary><p>Tap the big Galaxy Wearable title five times, quickly, on the About Galaxy Wearable screen. If it still does not open, update the app and try again. The menu may not exist on every app version.</p></details>
+            <details class="faq"><summary>Does Galaxy Watch for Kids work outside the US?</summary><p>Google's help page says it is currently available only in the US.</p></details>
+            <details class="faq"><summary>Which watches support kid mode?</summary><p>Samsung lists the Galaxy Watch8 LTE, Watch7 LTE and Watch6 LTE. Check Samsung's page before you buy; the list can change.</p></details>
+            <details class="faq"><summary>Is this sponsored?</summary><p>No. We bought the watch and pay for the plan ourselves.</p></details>
         </section>
 
         <section class="content-section" aria-labelledby="sources-title">
-            <div class="section-heading"><h2 id="sources-title">Sources</h2><p>Checked December 2026.</p></div>
+            <div class="section-heading"><h2 id="sources-title">Sources</h2><p class="updated">Checked December 5, 2026.</p></div>
             <ul class="sources">
-                <li><a href="https://www.samsung.com/us/watches/galaxy-watch-for-kids/" rel="noreferrer" target="_blank">Samsung: Galaxy Watch for Kids</a></li>
+                <li><a href="https://www.samsung.com/us/watches/galaxy-watch-for-kids/" rel="noreferrer" target="_blank">Samsung: Galaxy Watch for Kids</a> (models, requirements, fine print)</li>
+                <li><a href="https://support.google.com/families/answer/15843593" rel="noreferrer" target="_blank">Google: Set up Galaxy Watch for Kids</a></li>
                 <li><a href="https://blog.google/products/wear-os/galaxy-watch7-kids-family-link/" rel="noreferrer" target="_blank">Google: Samsung's kid-friendly smartwatch experience with Family Link</a></li>
-                <li>Hidden menu steps: our own screen recording, December 2026.</li>
+                <li><a href="https://support.apple.com/109036" rel="noreferrer" target="_blank">Apple: Set up Apple Watch for a family member</a></li>
+                <li>Hidden menu steps and plan details: our own setup, December 2026.</li>
             </ul>
         </section>
 
