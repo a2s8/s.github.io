@@ -25,6 +25,7 @@ Use for every informative guide (`/watch/`, `/kindle/`, ...). Copy `watch/index.
 - Private pages: `noindex` meta; never list them in `sitemap.xml`, `llms.txt` or `robots.txt`.
 
 ## After publishing
+- Update the landing page `/a/`: put the new video and guide in "New this week", add the video to "Press play" newest first, and add or refresh its tile.
 - Paste the page into Google's Rich Results Test and fix errors.
 - Put the page link in the YouTube description (first 2 lines) and pinned comment; link the video on the page.
 - Submit `sitemap.xml` in Google Search Console and Bing Webmaster Tools (one-time, needs the owner's sign-in).
