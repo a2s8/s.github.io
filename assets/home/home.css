@@ -65,8 +65,8 @@ footer{max-width:none;margin:0;background:#f9cdb8;color:var(--ink);padding:36px 
 }
 /* The page rises over the glass like a curtain; the glass word becomes the logo. */
 .stage{position:sticky;top:0;z-index:0}.stage~section,footer{position:relative;z-index:1}
-.brand{position:relative}.brand .mark,.brand .name{opacity:var(--old,1)}.slot{position:absolute;left:0;top:50%;height:46px;aspect-ratio:1064 / 226;transform:translateY(-50%)}.word{position:fixed;left:0;top:0;max-width:none;height:auto;transform-origin:0 0;visibility:hidden;pointer-events:none;z-index:1}
+.brand{position:relative}.brand .mark,.brand .name{opacity:var(--old,1)}.slot{position:absolute;left:0;top:50%;height:52px;aspect-ratio:994 / 256;transform:translateY(-50%)}.word{position:fixed;left:0;top:0;max-width:none;height:auto;transform-origin:0 0;visibility:hidden;pointer-events:none;z-index:1}
 .away .again.on,.away .hint.on{opacity:0;visibility:hidden}
-@media(max-width:760px){.slot{height:26px}.bar{min-height:58px}.bar nav{gap:14px}.bar nav a{font-size:14px}}
+@media(max-width:760px){.slot{height:29px}.bar{min-height:58px}.bar nav{gap:14px}.bar nav a{font-size:14px}}
 @media(max-width:380px){.bar nav{gap:10px}.bar nav a{font-size:13px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stage .again{display:none}.frame,.btn{transition:none}}
