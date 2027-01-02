@@ -43,7 +43,7 @@ a{color:inherit}img,svg{display:block;max-width:100%}a:focus-visible,button:focu
 .play h2{font:700 clamp(38px,5vw,74px)/1.02 var(--serif);letter-spacing:-.03em;word-spacing:.07em;margin:0 0 16px}.play p{max-width:25em;margin:0 0 12px;font-size:18px}.told{min-height:1.5em;font-weight:600;color:var(--red-text)}.play .again{position:static;transform:none}
 footer{max-width:1480px;margin:clamp(60px,8vw,120px) auto 0;padding:0 var(--pad) 40px;display:flex;align-items:center;gap:20px;color:var(--soft);font-size:15px}footer p{margin:0 auto 0 0;font:500 20px var(--serif);color:var(--ink)}footer .tiles{width:66px;height:66px;font-size:22px}
 
-.mark{height:34px;width:22px;fill:none;stroke:var(--red);stroke-width:31;stroke-linecap:round;stroke-linejoin:round}
+.mark{display:block;height:42px;width:auto}
 .bar{background:none}.bar.solid{background:#fff}
 /* Each room of the page takes the color of one cord. */
 .wall{max-width:none;padding:clamp(72px,8vw,130px) max(var(--pad),calc(50vw - 700px))}
