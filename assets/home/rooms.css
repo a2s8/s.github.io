@@ -6,7 +6,7 @@
 .rooms .head{align-items:end}.rooms .head h2,.say h2,.play h2{font:700 clamp(40px,6.3vw,92px)/1 var(--serif);letter-spacing:-.035em;word-spacing:.05em;margin:0;text-wrap:balance}
 .rooms .head p{font-size:19px;color:#45435f;max-width:18em}
 .strand{position:relative;z-index:0;margin:clamp(-40px,-1.5vw,0px) 0;overflow:hidden;pointer-events:none}.g{display:block;width:100%;height:auto;overflow:hidden}
-.cut path{fill:none;stroke:#fff;stroke-width:37;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 1.2;stroke-dashoffset:var(--d,0)}.cut.wide path{stroke-width:84}
+.cut path{fill:none;stroke:#fff;stroke-width:37;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 1.2;stroke-dashoffset:var(--d,0)}.cut.wide path{stroke-width:84}.run .cut.wide path{stroke-dashoffset:calc(var(--d,0) + .018)}
 
 .paint{height:auto;min-height:0;overflow:visible;background:none;padding-top:clamp(84px,10vw,150px)}
 .say{display:grid;grid-template-columns:1.25fr 1fr;gap:10px clamp(30px,6vw,100px);align-items:end;margin-bottom:clamp(36px,5vw,72px)}.say .work{grid-column:1/-1;font:500 20px var(--serif);color:#45435f;margin:0}.say h2{grid-row:2/4}.say>p:not(.work){font-size:19px;margin:0 0 8px;color:#2f2d4c}
