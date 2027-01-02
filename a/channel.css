@@ -66,3 +66,6 @@ a:focus-visible { outline: 3px solid #08777a; outline-offset: 5px; }
     .nav-links { gap: 9px; }
     .channel-banner { height: 185px; }
 }
+/* the dot of the last i is the point of .1: only a small 1 stands beside it */
+.name-one { position: relative; font-size: 1.15em; margin-right: .5em; }
+.name-one small { position: absolute; left: calc(100% + 1px); top: -.12em; font-size: .62em; line-height: 1; color: var(--accent); }
